@@ -1,0 +1,11 @@
+{
+  "expected": 84,
+  "completed": 84,
+  "missing": [],
+  "calibration_runs": 30,
+  "downstream_updates": 549600,
+  "calibration_updates": 7200,
+  "verified": true,
+  "all_complete": true,
+  "model_and_data_verification": true
+}

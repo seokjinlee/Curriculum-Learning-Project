@@ -1,0 +1,34 @@
+{
+  "source": "Curriculum_Transfer_Study_Complete_Project.zip (original scale-v1 archive)",
+  "original_manifest_entries_checked": 363,
+  "original_manifest_mismatches": 0,
+  "archived_calibration_runs": 30,
+  "archived_downstream_runs": 84,
+  "archived_downstream_optimizer_updates": 549600,
+  "archived_calibration_optimizer_updates": 7200,
+  "validation_environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "fresh_model_and_data_verification": "passed",
+  "archived_run_pairing_audit": "passed",
+  "archived_analysis_regeneration": {
+    "status": "passed",
+    "aggregate_csvs_matched": 11,
+    "rtol": 1e-09,
+    "atol": 1e-10
+  },
+  "fresh_calibration_smoke_test": {
+    "job": "cal_301_0",
+    "pool_hash_matched": true,
+    "exact_history_matched": false,
+    "maximum_absolute_accuracy_difference_fraction": 0.005208333333333333,
+    "maximum_absolute_loss_difference": 0.03003756
+  },
+  "full_fresh_training_repeated": false,
+  "notes": "Archive integrity and saved-log analysis are not independent full-training replication. The smoke test ran under a different Python/PyTorch version. Original archived results remain unchanged.",
+  "analysis_launcher_test": "passed; graph reconstruction, verify, audit, all 11 aggregate CSV comparisons, figure regeneration"
+}
