@@ -1,0 +1,32 @@
+{
+  "dataset": "A",
+  "layers": 2,
+  "pool_per_skill": 2048,
+  "seed": 202,
+  "method": "replay",
+  "steps": 6400,
+  "review_steps": 800,
+  "challenge_steps": 200,
+  "initial_hash": "640b87380c5d37948c335bd1a2ec9e16c2e4c6059b7e7ff7d396d6fe545d5587",
+  "pool_hash": "50d5ae7ff7acc4c3fbdec6358b4161cc9ff7aa9f437ed9b2ddfe168ab100d2c2",
+  "multiset_hash": "d14bd9ebe2490e373432d12410f8e0258f7de78ebaf6f9a4471712912c9470d3",
+  "order_hash": "8e269057821acc6219866dab8246cafc1f5754f137389f3622593778c323b5a4",
+  "introduction_order": null,
+  "review_hash": "b12d7d1d686e64bc426e2b31768fb2567cfa837e238b72e1cf3454d8158a0f77",
+  "challenge_hash": "cf5364c88a2106f485f9a33f7c85d14e55b084f21cc39d13ef562baf45959ae3",
+  "counts": [
+    47555,
+    51885,
+    59587,
+    45773
+  ],
+  "distinct": 8192,
+  "setup_cpu": 0.07391692499993496,
+  "train_cpu": 73.60125027700235,
+  "policy_cpu": 0.9199641999987307,
+  "main_cpu": 74.59513140200102,
+  "review_cpu": 5.626286269997877,
+  "challenge_cpu": 2.0736715620000723,
+  "eval_cpu": 7.711826351999662,
+  "wall_seconds": 97.77936756699978
+}
